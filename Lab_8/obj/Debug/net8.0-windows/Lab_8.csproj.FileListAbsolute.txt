@@ -1,0 +1,17 @@
+C:\Users\1\source\repos\Lab_6\Lab_8\bin\Debug\net8.0-windows\Lab_8.exe
+C:\Users\1\source\repos\Lab_6\Lab_8\bin\Debug\net8.0-windows\Lab_8.deps.json
+C:\Users\1\source\repos\Lab_6\Lab_8\bin\Debug\net8.0-windows\Lab_8.runtimeconfig.json
+C:\Users\1\source\repos\Lab_6\Lab_8\bin\Debug\net8.0-windows\Lab_8.dll
+C:\Users\1\source\repos\Lab_6\Lab_8\bin\Debug\net8.0-windows\Lab_8.pdb
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.Form1.resources
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.csproj.GenerateResource.cache
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.AssemblyInfoInputs.cache
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.AssemblyInfo.cs
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.sourcelink.json
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.dll
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\refint\Lab_8.dll
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.pdb
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\Lab_8.genruntimeconfig.cache
+C:\Users\1\source\repos\Lab_6\Lab_8\obj\Debug\net8.0-windows\ref\Lab_8.dll
